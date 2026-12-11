@@ -14,7 +14,7 @@ require (
 	github.com/warthog618/go-gpiocdev v0.10.0
 	golang.org/x/crypto v0.61.0
 	golang.org/x/image v0.49.0
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 	gorm.io/driver/sqlite v1.6.0
 	gorm.io/gorm v1.31.2
 	modernc.org/sqlite v1.64.0
